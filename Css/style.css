@@ -1,0 +1,723 @@
+header {
+    background-image: url(../img/hero-bg.jpg);
+    background-position: center center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+nav {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.navbar-brand {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.nav-link {
+    color: #fff !important;
+}
+
+.nav-item {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+
+}
+
+.layer {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.layer h1 {
+    font-size: 72px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 86px;
+}
+
+.blink::after {
+    content: "";
+    animation-name: blinking;
+    animation-duration: 0.5s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes blinking {
+    0% {
+        content: "";
+    }
+
+    50% {
+        content: "|";
+    }
+
+    100% {
+        content: "";
+    }
+}
+
+.words::after {
+    content: "";
+    animation-name: blabla;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes blabla {
+    0% {
+        content: "D";
+    }
+
+    1.4% {
+        content: "De";
+    }
+
+    2.8% {
+        content: "Des";
+    }
+
+    4.22% {
+        content: "Desi";
+    }
+
+    5.63% {
+        content: "Desig";
+    }
+
+    8.45% {
+        content: "Design";
+    }
+
+    9.89% {
+        content: "Designe";
+    }
+
+    11.2% {
+        content: "Designer";
+    }
+
+    12.6% {
+        content: "Designer";
+    }
+
+    14.0% {
+        content: "Designe";
+    }
+
+    15.49% {
+        content: "Design";
+    }
+
+    16.9% {
+        content: "Desig";
+    }
+
+    18.3% {
+        content: "Desi";
+    }
+
+    19.7% {
+        content: "Des";
+    }
+
+    21.1% {
+        content: "De";
+    }
+
+    22.5% {
+        content: "Dev";
+    }
+
+    23.9% {
+        content: "Deve";
+    }
+
+    25.3% {
+        content: "Devel";
+    }
+
+    26.7% {
+        content: "Develo";
+    }
+
+    28.16% {
+        content: "Develop";
+    }
+
+    29.5% {
+        content: "Develope";
+    }
+
+    30.9% {
+        content: "Developer";
+    }
+
+    33.39% {
+        content: "Develope";
+    }
+
+    33.8% {
+        content: "Develop";
+    }
+
+    35.2% {
+        content: "Develo";
+    }
+
+    36.6% {
+        content: "Devel";
+    }
+
+    38% {
+        content: "Deve";
+    }
+
+    39.2% {
+        content: "De";
+    }
+
+    40.5% {
+        content: "D";
+    }
+
+    40.9% {
+        content: "|";
+    }
+
+    41.2% {
+        content: "F";
+    }
+
+    42.5% {
+        content: "Fr";
+    }
+
+    43.2% {
+        content: "Fre";
+    }
+
+    44.5% {
+        content: "Free";
+    }
+
+    45.7% {
+        content: "Freel";
+    }
+
+    47.1% {
+        content: "Freela";
+    }
+
+    48.5% {
+        content: "Freelan";
+    }
+
+    49.9% {
+        content: "Freelanc";
+    }
+
+    51.3% {
+        content: "Freelance";
+    }
+
+    53.7% {
+        content: "Freelancer";
+    }
+
+    54.1% {
+        content: "Freelance";
+    }
+
+    55.5% {
+        content: "Freelanc";
+    }
+
+    56.9% {
+        content: "Freelan";
+    }
+
+    58.3% {
+        content: "Freela";
+    }
+
+    59.7% {
+        content: "Freel";
+    }
+
+    61.1% {
+        content: "Fre";
+    }
+
+    62.5% {
+        content: "Fr";
+    }
+
+    63.9% {
+        content: "F";
+    }
+
+    65.1% {
+        content: "|";
+    }
+
+    66.5% {
+        content: "P";
+    }
+
+    67.9% {
+        content: "Ph";
+    }
+
+    69.1% {
+        content: "Pho";
+    }
+
+    70.5% {
+        content: "Phot";
+    }
+
+    71.9% {
+        content: "Photo";
+    }
+
+    73.1% {
+        content: "Photog";
+    }
+
+    74.5% {
+        content: "Photogr";
+    }
+
+    75.9% {
+        content: "Photogra";
+    }
+
+    77.1% {
+        content: "Photograp";
+    }
+
+    78.5% {
+        content: "Photograph";
+    }
+
+    79.3% {
+        content: "Photographe";
+    }
+
+    82.1% {
+        content: "Photographer";
+    }
+
+    82.5% {
+        content: "Photographe";
+    }
+
+    83.9% {
+        content: "Photograph";
+    }
+
+    85.1% {
+        content: "Photograp";
+    }
+
+    86.5% {
+        content: "Photogra";
+    }
+
+    87.9% {
+        content: "Photogr";
+    }
+
+    89.1% {
+        content: "Photog";
+    }
+
+    90.5% {
+        content: "Photo";
+    }
+
+    91.9% {
+        content: "Phot";
+    }
+
+    93% {
+        content: "Pho";
+    }
+
+    95% {
+        content: "Ph";
+    }
+
+    98% {
+        content: "P";
+    }
+
+    100% {
+        content: "|";
+    }
+}
+
+@media screen and (min-width:992px) {
+    .nav-item {
+        position: relative;
+    }
+
+    .nav-item::before {
+        position: absolute;
+        content: "";
+        bottom: 0;
+        width: 0%;
+        height: 2px;
+        background-color: #fff;
+        transition-duration: 0.5s;
+    }
+
+    .nav-item:hover::before {
+        width: 100%;
+    }
+}
+
+body {
+    background-color: #F5F5F5;
+}
+
+.box-shadow {
+    background-color: #fff;
+    margin-bottom: 3rem;
+    z-index: 2;
+    box-shadow: 0 1px 1px 0 rgba(0, 0, 0, 0.06), 0 2px 5px 0 rgba(0, 0, 0, 0.2);
+}
+
+.title-s {
+    font-weight: 600;
+    color: #1e1e1e;
+    font-size: 1.1rem;
+}
+
+.prog {
+    width: 100%;
+    height: 12px;
+    background-color: #CDE1F8;
+    border-radius: 1px;
+    overflow: hidden;
+}
+
+.html {
+    width: 85%;
+    height: 100%;
+    background-color: #0078FF;
+}
+
+.css {
+    width: 75%;
+    height: 100%;
+    background-color: #0078FF;
+}
+
+.php {
+    width: 50%;
+    height: 100%;
+    background-color: #0078FF;
+}
+#about
+{
+    background-color: #0078FF;
+}
+.js {
+    width: 90%;
+    height: 100%;
+    background-color: #0078FF;
+}
+
+#about h5 {
+    position: relative;
+    font-size: 32px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 500;
+}
+
+#about h5::before {
+    content: "";
+    position: absolute;
+    height: 3px;
+    background-color: #0078ff;
+    width: 100px;
+    bottom: -12px;
+}
+
+.upper-content h3 {
+    font-size: 48px;
+    font-weight: 700;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.dash {
+    width: 40px;
+    height: 5px;
+    background-color: #0078FF;
+}
+
+.inner-circle i {
+    font-size: 40px;
+    width: 98%;
+    height: 98%;
+    border-radius: 50%;
+    background-color: #fff;
+    transition-duration: 0.3s;
+}
+
+.ser-box {
+    background-color: #fff;
+    padding: 2.5rem 1.3rem;
+    border-radius: 1rem;
+    margin-bottom: 3rem;
+    text-align: center;
+}
+
+.ser-box:hover .inner-circle i {
+    background-color: #0078FF;
+}
+
+.ser-box:hover .inner-circle {
+    box-shadow: 0 0 0 10px #CDE1F8;
+}
+
+.inner-circle {
+    transition-duration: 0.3s;
+    background-color: #0078FF;
+    width: 100px;
+    height: 100px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-radius: 50%;
+    box-shadow: 0 0 0 10px #0078ff;
+}
+
+.con {
+    background-image: url(../img/counters-bg.jpg);
+    background-position: center center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.over {
+    padding: 6rem 0;
+    background-color: #0078ff;
+    opacity: 0.7;
+}
+
+.inner-circle-counter {
+    transition-duration: 0.3s;
+    width: 70px;
+    height: 70px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-radius: 50%;
+    box-shadow: 0 0 0 10px #CDE1F8;
+}
+
+.inner-circle-counter i {
+    font-size: 40px;
+    width: 98%;
+    height: 98%;
+    border-radius: 50%;
+    transition-duration: 0.3s;
+}
+
+.counterContent p {
+    font-size: 2rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #fff;
+}
+
+.counterContent span {
+    font: 1rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #FFFFFF;
+}
+
+.left-content-work h2 {
+    font-size: 19.2px;
+    font-weight: 500;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.left-content-work p {
+    font-size: 12.8px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #4E4E4E;
+}
+
+.left-content-work span {
+    color: #0078FF;
+}
+
+.right-icon-work i {
+    width: 35px;
+    height: 35px;
+    font-size: 35px;
+    font-weight: 400;
+    color: #0078FF;
+    border-radius: 50%;
+    box-shadow: 0 0 0 3px #0078FF;
+}
+
+#work .card {
+    box-shadow: 0 13px 8px -10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 3rem;
+}
+
+.card-img img {
+    transition-duration: 1s;
+
+}
+
+.card-img {
+    overflow: hidden;
+}
+
+#work .card:hover img {
+    transform: scale(1.35, 1.35);
+}
+
+.slider {
+    background-image: url(../img/overlay-bg.jpg);
+    background-position: center center;
+    background-size: cover;
+    position: relative;
+}
+
+.overlay-slide {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: #0078FF;
+    opacity: 0.7;
+}
+
+.carousel-item p {
+    width: 63%;
+    margin: auto;
+}
+
+.carousel-indicators button {
+    height: 12px !important;
+    width: 12px !important;
+    border-radius: 50%;
+}
+
+.width30 {
+    width: 30px;
+}
+
+.blog-footer span {
+    color: #000;
+    transition-duration: 0.5s;
+}
+
+.blog-footer span:hover {
+    color: #0078FF;
+}
+
+.contact {
+    background-image: url(../img/overlay-bg.jpg);
+    background-position: center center;
+    background-size: cover;
+    background-attachment: fixed;
+    box-shadow: 0 13px 8px -10px rgba(0, 0, 0, 0.1);
+
+}
+
+.contact .layer {
+    width: 100%;
+    background-color: #0078ffb8;
+    padding: 120px 0;
+    box-shadow: 0 13px 8px -10px rgba(0, 0, 0, 0.1);
+}
+
+.contact .container {
+    padding: 48px;
+    background-color: white;
+}
+
+.contact .layer .inner {
+    padding: 0 12px;
+}
+
+.contact .layer .inner h2 {
+    font-size: 32px;
+    position: relative;
+    margin-bottom: 40px;
+}
+
+.contact .layer .inner h2::before {
+    content: "";
+    position: absolute;
+    height: 3px;
+    background-color: #0078ff;
+    width: 100px;
+    bottom: -12px;
+
+
+}
+
+.contact .layer .inner input {
+    padding: 10px 15px;
+    margin-bottom: 18px;
+}
+
+.contact .layer .inner textarea {
+    height: 130px;
+    padding: 12px 15px;
+    margin-bottom: 30px;
+}
+
+.contact .layer .inner ul {
+    list-style: none;
+    margin: 20px 0;
+    padding: 0;
+
+}
+
+.contact .layer .inner ul li span {
+    color: #0078ff;
+    margin-right: 10px;
+
+
+}
+
+.contact .layer .inner ul li {
+    margin-bottom: 10px;
+}
+
+.contact .layer .inner .social-link li {
+    width: 50px;
+    height: 50px;
+    margin-right: 15px;
+    border: 4px solid #0078ff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    font-size: 19.2px;
+    transition-duration: 0.3s;
+}
+
+.contact .layer .inner .social-link a {
+    text-decoration: none;
+}
+
+.contact .layer .inner .social-link li:hover {
+    border: 4px solid #298eff;
+    color: white;
+    background-color: #0078ff;
+
+}
